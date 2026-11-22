@@ -27,7 +27,7 @@ def cadastrar_receita():
     print("\n=== CADASTRAR RECEITA ===")
 
     descricao = input("Descrição: ")
-    valor = float(input("Valor: "))
+    valor = float(input("Valor: ").replace(",", ".")) #Substitui a vírgula por ponto para evitar erro de conversão
     data = input("Data (DD-MM-AAAA): ")
 
     conexao = conectar_banco()
@@ -89,7 +89,7 @@ def atualizar_receita():
         return
 
     descricao = input("Nova descrição: ")
-    valor = float(input("Novo valor: "))
+    valor = float(input("Novo valor: ").replace(",", ".")) #Substitui a vírgula por ponto para evitar erro de conversão
     data = input("Nova data (DD-MM-AAAA): ")
 
     cursor.execute("""UPDATE receitas

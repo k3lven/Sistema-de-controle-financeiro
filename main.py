@@ -1,5 +1,6 @@
 # MENU PRINCIPAL
 from funcoes.receitas import *
+from funcoes.despesas import *
 
 def menu_principal():
 
@@ -47,10 +48,13 @@ def menu_receitas():
                 criar_tabela_receitas()
                 cadastrar_receita()
             case '2':
+                criar_tabela_receitas()
                 listar_receitas()
             case '3':
+                criar_tabela_receitas()
                 atualizar_receita()
             case '4':
+                criar_tabela_receitas()
                 excluir_receita()
             case '0':
                 break 
@@ -76,13 +80,17 @@ def menu_despesas():
 
         match opcao:
             case '1':
-                pass
+                criar_tabela_despesas()
+                cadastrar_despesa()
             case '2':
-                pass
+                criar_tabela_despesas()
+                listar_despesas()
             case '3':
-                pass
+                criar_tabela_despesas()
+                atualizar_despesa()
             case '4':
-                pass
+                criar_tabela_despesas()
+                excluir_despesa()
             case '0':
                 break
             case _:
