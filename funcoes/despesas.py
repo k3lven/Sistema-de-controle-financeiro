@@ -150,3 +150,5 @@ def excluir_despesa():
     conexao.close()
 
     print("\nDespesa excluída com sucesso!")
+
+

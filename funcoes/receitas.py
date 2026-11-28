@@ -27,7 +27,11 @@ def cadastrar_receita():
     print("\n=== CADASTRAR RECEITA ===")
 
     descricao = input("Descrição: ")
+<<<<<<< HEAD
     valor = float(input("Valor: ").replace(",", ".")) #Substitui a vírgula por ponto para evitar erro de conversão
+=======
+    valor = float(input("Valor: ").replace(',', '.'))
+>>>>>>> c7abc26 (Implementa as funções das transações e coloca as funcionalidades no menu e corrige erros de sintaxe)
     data = input("Data (DD-MM-AAAA): ")
 
     conexao = conectar_banco()
