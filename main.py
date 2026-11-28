@@ -1,10 +1,10 @@
+
 # MENU PRINCIPAL
+
 from funcoes.receitas import *
 from funcoes.despesas import *
-<<<<<<< HEAD
-=======
 from funcoes.transacoes import *
->>>>>>> c7abc26 (Implementa as funções das transações e coloca as funcionalidades no menu e corrige erros de sintaxe)
+
 
 def menu_principal():
 
@@ -30,7 +30,10 @@ def menu_principal():
                 break
             case _:
                 print("Opção inválida! Digite um número de 0 a 3.")
-        input('Pressione "ENTER" para continuar.')
+
+        if opcao != '0':
+            input('Pressione "ENTER" para continuar.')
+
 
 # MENU DE RECEITAS
 
@@ -51,19 +54,18 @@ def menu_receitas():
             case '1':
                 cadastrar_receita()
             case '2':
-                criar_tabela_receitas()
                 listar_receitas()
             case '3':
-                criar_tabela_receitas()
                 atualizar_receita()
             case '4':
-                criar_tabela_receitas()
                 excluir_receita()
             case '0':
-                break 
+                break
             case _:
-                 print("Opção inválida! Digite um número de 0 a 4.")
-        input('Pressione "ENTER" para continuar.')
+                print("Opção inválida! Digite um número de 0 a 4.")
+
+        if opcao != '0':
+            input('Pressione "ENTER" para continuar.')
 
 
 # MENU DE DESPESAS
@@ -83,32 +85,20 @@ def menu_despesas():
 
         match opcao:
             case '1':
-<<<<<<< HEAD
-                criar_tabela_despesas()
-                cadastrar_despesa()
-            case '2':
-                criar_tabela_despesas()
-                listar_despesas()
-            case '3':
-                criar_tabela_despesas()
-                atualizar_despesa()
-            case '4':
-                criar_tabela_despesas()
-=======
                 cadastrar_despesa()
             case '2':
                 listar_despesas()
             case '3':
                 atualizar_despesa()
             case '4':
->>>>>>> c7abc26 (Implementa as funções das transações e coloca as funcionalidades no menu e corrige erros de sintaxe)
                 excluir_despesa()
             case '0':
                 break
             case _:
-                 print("Opção inválida! Digite um número de 0 a 4.")
-        input('Pressione "ENTER" para continuar.')
-        
+                print("Opção inválida! Digite um número de 0 a 4.")
+
+        if opcao != '0':
+            input('Pressione "ENTER" para continuar.')
 
 
 # MENU DE TRANSAÇÕES
@@ -135,9 +125,11 @@ def menu_transacoes():
             case '0':
                 break
             case _:
-                print("Opção inválida! Digite um número de 0 a 3.") # Ajustado para 0 a 3
-                    
-        input('Pressione "ENTER" para continuar.')
+                print("Opção inválida! Digite um número de 0 a 3.")
+
+        if opcao != '0':
+            input('Pressione "ENTER" para continuar.')
+
 
 if __name__ == "__main__":
 
