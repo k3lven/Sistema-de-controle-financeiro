@@ -1,12 +1,9 @@
-
 import sqlite3
-
 
 def conectar_banco():
     """Conecta ao banco de dados SQLite."""
     conexao = sqlite3.connect("banco.db")
     return conexao
-
 
 # 1 - LISTAR TODAS AS TRANSAÇÕES
 def listar_transacoes():

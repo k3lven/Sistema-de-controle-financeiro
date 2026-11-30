@@ -1,10 +1,8 @@
-
 # MENU PRINCIPAL
 
 from funcoes.receitas import *
 from funcoes.despesas import *
 from funcoes.transacoes import *
-
 
 def menu_principal():
 
